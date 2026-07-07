@@ -1,0 +1,8 @@
+{
+    "enable_debug": {
+        "description": "开启 debug 日志输出",
+        "type": "bool",
+        "hint": "开启后，test_log 指令将同时输出 debug 级别的日志",
+        "default": false
+    }
+}
